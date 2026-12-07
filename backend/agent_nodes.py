@@ -12,6 +12,7 @@ llm = ChatGroq(
     model="qwen/qwen3.8-27b",  # Groq's recommended model (27B, 131K context)
     api_key=os.getenv("GROQ_API_KEY"),
     temperature=0,
+    max_tokens=500,  # Limit tokens to stay within free tier (1000 OTPM limit)
 )
 
 # ── Prompts ───────────────────────────────────────────────────────────────────
