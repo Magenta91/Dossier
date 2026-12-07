@@ -9,7 +9,7 @@ from agent_state import AgentState
 
 # ── LLM setup ────────────────────────────────────────────────────────────────
 llm = ChatGroq(
-    model="llama-3.1-70b-versatile",  # Using stable Llama 3.1 model
+    model="llama3-70b-8192",  # Groq's stable 70B model
     api_key=os.getenv("GROQ_API_KEY"),
     temperature=0,
 )
