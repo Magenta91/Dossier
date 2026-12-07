@@ -2,7 +2,7 @@
 Tool-based agent: LLM generates Drive API queries directly using function calling.
 """
 import os
-from datetime import datetime
+from datetime import datetime, timedelta
 from typing import List
 from langchain_groq import ChatGroq
 from langchain.agents import AgentExecutor, create_tool_calling_agent
@@ -59,7 +59,7 @@ IMPORTANT Rules:
 
 Examples:
 User: "Find the financial report from last week"
-Query: (name contains 'financial' or name contains 'report') and modifiedTime > '{(datetime.now().replace(day=datetime.now().day-7)).strftime("%Y-%m-%d")}T00:00:00' and trashed = false and mimeType != 'application/vnd.google-apps.folder'
+Query: (name contains 'financial' or name contains 'report') and modifiedTime > '2024-05-05T00:00:00' and trashed = false and mimeType != 'application/vnd.google-apps.folder'
 
 User: "Show me all PDFs"
 Query: mimeType = 'application/pdf' and trashed = false and mimeType != 'application/vnd.google-apps.folder'
