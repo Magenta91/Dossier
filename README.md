@@ -114,7 +114,7 @@ frontend at strreamlit cloud: https://dossier-drive-assistant.streamlit.app/
 |---|---|
 | **Backend Framework** | FastAPI + Uvicorn |
 | **Agent Framework** | LangChain (Tool Calling Agent) |
-| **LLM** | Groq API — `llama-3.3-70b-versatile` |
+| **LLM** | Groq API — `qwen/qwen3.8-27b` |
 | **Drive Integration** | Google Drive API v3 (`files.list` method) |
 | **Frontend** | Streamlit 1.39+ |
 | **Backend Hosting** | Render (Web Service) |

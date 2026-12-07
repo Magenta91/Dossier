@@ -12,7 +12,7 @@ from drive_search_tool import DriveSearchTool
 
 # ── LLM setup ────────────────────────────────────────────────────────────────
 llm = ChatGroq(
-    model="llama3-70b-8192",  # Groq's stable 70B model
+    model="qwen/qwen3.8-27b",  # Groq's recommended model (27B, 131K context)
     api_key=os.getenv("GROQ_API_KEY"),
     temperature=0,
 )
