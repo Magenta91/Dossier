@@ -12,7 +12,7 @@ from drive_search_tool import DriveSearchTool
 
 # ── LLM setup ────────────────────────────────────────────────────────────────
 llm = ChatGroq(
-    model="llama-3.3-70b-versatile",
+    model="llama-3.1-70b-versatile",  # Using stable Llama 3.1 model
     api_key=os.getenv("GROQ_API_KEY"),
     temperature=0,
 )
